@@ -1,0 +1,14 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.env
+*.pdf
+*.db
+*.sqlite
+*.bin
+*.pkl
+node_modules/
+dist/
+build/
